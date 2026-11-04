@@ -42,7 +42,3 @@ Timer de produtividade no estilo **Pomodoro**: alterne entre períodos de foco e
 2. Abra o arquivo `index.html` no navegador
 
 Não precisa instalar nada.
-
----
-
-Feito por [Isabella Piffer](https://github.com/isabellapiffer) 💗
