@@ -2,7 +2,7 @@
 
 Timer de produtividade no estilo **Pomodoro**: alterne entre períodos de foco e de descanso, com sons de aviso e música opcional para ajudar na concentração.
 
-**🔗 Acesse:** _(coloque aqui o link do Vercel)_
+**🔗 Acesse:** https://fokus-one-iota.vercel.app
 
 <!-- Coloque um print da tela aqui: arraste a imagem para o editor do GitHub e ele gera o link -->
 
